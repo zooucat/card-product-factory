@@ -47,3 +47,7 @@ pnpm-debug.log*
 *.log
 logs/
 tmp/
+
+# Local learning notes (private)
+.learning/
+

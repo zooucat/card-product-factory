@@ -1,0 +1,17 @@
+{
+  "ownership-guard": {
+    "enabled": true,
+    "PreToolUse": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "./scripts/guard-ownership.py",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}
